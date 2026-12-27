@@ -38,7 +38,7 @@
 
 [![The trailer: seven cars at the castle gate at night, with the VRC logo](docs/img/jizda-promo-en.webp)](https://vrcgame.4xs.dev/video/promo-en.mp4)
 
-**[Watch the trailer](https://vrcgame.4xs.dev/video/promo-en.mp4)**, 35 seconds, in English. Also [in Czech](https://vrcgame.4xs.dev/video/promo.mp4).
+**[Watch the trailer](https://vrcgame.4xs.dev/video/promo-en.mp4)**, 34 seconds, in English. Also [in Czech](https://vrcgame.4xs.dev/video/promo.mp4).
 
 Every race can be replayed from the street, from the air or from the car, and saved as a video. These three were made in the game itself. Click a picture to watch.
 
