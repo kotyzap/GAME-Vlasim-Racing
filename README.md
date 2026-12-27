@@ -14,13 +14,14 @@
 </p>
 
 <p align="center">
-  <a href="https://vrc.4xs.dev"><img src="https://img.shields.io/badge/Na_start-vrc.4xs.dev-d8232a?style=for-the-badge&labelColor=14181d" alt="Play now at vrc.4xs.dev"></a>
-  <a href="https://vrcgame.4xs.dev"><img src="https://img.shields.io/badge/Website-vrcgame.4xs.dev-ffd21f?style=for-the-badge&labelColor=14181d" alt="Website vrcgame.4xs.dev"></a>
+  <a href="https://vrc.4xs.dev/?lang=en"><img src="https://img.shields.io/badge/Play-vrc.4xs.dev-d8232a?style=for-the-badge&labelColor=14181d" alt="Play now at vrc.4xs.dev"></a>
+  <a href="https://vrcgame.4xs.dev/en/"><img src="https://img.shields.io/badge/Website-vrcgame.4xs.dev-ffd21f?style=for-the-badge&labelColor=14181d" alt="Website vrcgame.4xs.dev"></a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/price-free-2ea44f" alt="Free">
   <img src="https://img.shields.io/badge/install-none-2ea44f" alt="Nothing to install">
+  <img src="https://img.shields.io/badge/language-English_%C2%B7_%C4%8Cesky-d8232a" alt="In English and Czech">
   <img src="https://img.shields.io/badge/phone_·_tablet_·_computer-1d4f9c" alt="Phone, tablet, computer">
   <img src="https://img.shields.io/badge/three.js-000000?logo=threedotjs&logoColor=white" alt="three.js">
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
@@ -35,6 +36,10 @@
 
 ## See it drive
 
+[![The trailer: seven cars at the castle gate at night, with the VRC logo](docs/img/jizda-promo-en.webp)](https://vrcgame.4xs.dev/video/promo-en.mp4)
+
+**[Watch the trailer](https://vrcgame.4xs.dev/video/promo-en.mp4)**, 35 seconds, in English. Also [in Czech](https://vrcgame.4xs.dev/video/promo.mp4).
+
 Every race can be replayed from the street, from the air or from the car, and saved as a video. These three were made in the game itself. Click a picture to watch.
 
 | [![Okruh](docs/img/jizda-okruh.webp)](https://vrcgame.4xs.dev/video/okruh.mp4) | [![Stodvanáctka](docs/img/jizda-stodvanactka.webp)](https://vrcgame.4xs.dev/video/stodvanactka.mp4) | [![Beverly](docs/img/jizda-beverly.webp)](https://vrcgame.4xs.dev/video/beverly.mp4) |
@@ -45,7 +50,7 @@ Every race can be replayed from the street, from the air or from the car, and sa
 
 [![The cars on the website: a column of seven cars, one large 3D car and its detail card](img/auta.jpg)](https://vrcgame.4xs.dev)
 
-On the [website](https://vrcgame.4xs.dev) you can turn each car, zoom in and try its colours.
+On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and try its colours.
 
 | | Nickname | Car | |
 |:---:|---|---|---|
@@ -77,28 +82,32 @@ Streets, houses and hills come from map data. Each track can be driven both ways
 | Zámecká brána, the château gate | Cherry trees in U Vorliny street | The Chinese pavilion in the park |
 | ![Chapel on Beverly](docs/img/kaple.webp) | ![Observatory at sunset](docs/img/hvezdarna.webp) | ![Ice rink](docs/img/stadion.webp) |
 | The little chapel on Beverly hill | The observatory | The ice rink |
+| ![Shop U Zelingrů at night](docs/img/zelingr.webp) | ![Grocery U Kolářů](docs/img/kolar.webp) | ![Domašínská brána at sunset](docs/img/domasin.webp) |
+| The shop U Zelingrů | The grocery U Kolářů | Domašínská brána, the Domašín gate |
 
 ## Alone or with friends
+
+Menus, captions, jokes and the co-driver speak English or Czech. Two flags in the menu switch between them.
 
 | | |
 |---|---|
 | **VRC** | All eight tracks in a row, 35.3 km against the clock. A co-driver reads you the bends, and every restart costs 5 seconds. |
-| **Závod** | A race against five rivals and everyday traffic. |
-| **Souboj** | Live, up to six players. Send a link or a four-digit PIN. |
-| **Výzva** | Drive a time and send it to a friend, who races your ghost whenever it suits. |
-| **Záznam** | Replay the race and save it as a video. |
+| **Race** (Závod) | A race against five rivals and everyday traffic. |
+| **Duel** (Souboj) | Live, up to six players. Send a link or a four-digit PIN. |
+| **Challenge** (Výzva) | Drive a time and send it to a friend, who races your ghost whenever it suits. |
+| **Replay** (Záznam) | Replay the race and save it as a video. |
 
 ## How to drive
 
 **On a phone**, the left thumb turns the wheel and the right one holds the gas and the brake.
 
-![The game on a phone: steering wheel on the left, gas and brake on the right](docs/img/telefon.webp)
+![The game on a phone: steering wheel on the left, gas and brake on the right](docs/img/telefon-en.webp)
 
 | On a keyboard | |
 |---|---|
 | Arrows or `W` `A` `S` `D` | steer, gas and brake |
 | `Space` | handbrake |
-| `Shift` | a short boost |
+| `Shift` | pickled sausage, a short boost |
 | `R` | back to the track |
 | `C` | camera |
 | `H` | horn |
@@ -112,7 +121,7 @@ Streets, houses and hills come from map data. Each track can be driven both ways
 
 ## What is in this repository
 
-The finished website (`docs/`) with its videos, except for the turning 3D cars, which are only on [vrcgame.4xs.dev](https://vrcgame.4xs.dev), and the overview picture (`bento/`). The source code of the game is not public.
+The finished website (`docs/`) in Czech and English with its videos, except for the turning 3D cars, which are only on [vrcgame.4xs.dev](https://vrcgame.4xs.dev), and the overview picture (`bento/`). The source code of the game is not public.
 
 ## Credits
 
