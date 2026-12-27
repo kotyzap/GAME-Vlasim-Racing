@@ -51,7 +51,7 @@ On the [website](https://vrcgame.4xs.dev) you can turn each car, zoom in and try
 |:---:|---|---|---|
 | <img src="docs/auta/golf.webp" alt="" width="150"> | **Golfík** | Volkswagen Golf 1.6 D | Rattles like a tractor, but pulls from low down. |
 | <img src="docs/auta/felicia.webp" alt="" width="150"> | **Kašpárek** | Škoda Felicia Pickup | Room in the back for a barrel and a victory. |
-| <img src="docs/auta/panda.webp" alt="" width="150"> | **Pink Panther** | Fiat Panda | Pink. Whoever laughs comes second. |
+| <img src="docs/auta/panda.webp" alt="" width="150"> | **Pink Panther** | Fiat Uno | Pink. Whoever laughs comes second. |
 | <img src="docs/auta/p106.webp" alt="" width="150"> | **Jahoda** | Peugeot 106 Kid | Denim seats, foot to the floor. |
 | <img src="docs/auta/octavia.webp" alt="" width="150"> | **Střela** | Škoda Octavia 1.6 | 75 kilowatts on paper, a rocket at heart. |
 | <img src="docs/auta/legacy.webp" alt="" width="150"> | **Subárko** | Subaru Legacy 2.0R | The boxer burbles, all four wheels pull. |
