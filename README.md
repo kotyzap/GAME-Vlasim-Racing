@@ -44,7 +44,7 @@ Every race can be replayed from the street, from the air or from the car, and sa
 
 | [![Okruh](docs/img/jizda-okruh.webp)](https://vrcgame.4xs.dev/video/okruh.mp4) | [![Stodvanáctka](docs/img/jizda-stodvanactka.webp)](https://vrcgame.4xs.dev/video/stodvanactka.mp4) | [![Beverly](docs/img/jizda-beverly.webp)](https://vrcgame.4xs.dev/video/beverly.mp4) |
 |:---:|:---:|:---:|
-| **Okruh** in Kašpárek<br>a win against five rivals | **Stodvanáctka** in Jahoda<br>5.4 km in 2:07.1 | **Beverly** in Střela<br>a challenge between two friends |
+| **Okruh** in Clown<br>a win against five rivals | **Stodvanáctka** in Strawberry<br>5.4 km in 2:07.1 | **Beverly** in Bullet<br>a challenge between two friends |
 
 ## Seven cars, seven nicknames
 
@@ -54,13 +54,13 @@ On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and
 
 | | Nickname | Car | |
 |:---:|---|---|---|
-| <img src="docs/auta/golf.webp" alt="" width="150"> | **Golfík** | Volkswagen Golf 1.6 D | Rattles like a tractor, but pulls from low down. |
-| <img src="docs/auta/felicia.webp" alt="" width="150"> | **Kašpárek** | Škoda Felicia Pickup | Room in the back for a barrel and a victory. |
-| <img src="docs/auta/panda.webp" alt="" width="150"> | **Pink Panther** | Fiat Uno | Pink. Whoever laughs comes second. |
-| <img src="docs/auta/p106.webp" alt="" width="150"> | **Jahoda** | Peugeot 106 Kid | Denim seats, foot to the floor. |
-| <img src="docs/auta/octavia.webp" alt="" width="150"> | **Střela** | Škoda Octavia 1.6 | 75 kilowatts on paper, a rocket at heart. |
-| <img src="docs/auta/legacy.webp" alt="" width="150"> | **Subárko** | Subaru Legacy 2.0R | The boxer burbles, all four wheels pull. |
-| <img src="docs/auta/verso.webp" alt="" width="150"> | **Korolka** | Toyota Corolla Verso | Seven seats, and everyone yells to go faster. |
+| <img src="docs/auta/en/golf.webp" alt="" width="150"> | **Golfee** (Golfík) | Volkswagen Golf 1.6 D | Rattles like a tractor, but pulls from low down. |
+| <img src="docs/auta/en/felicia.webp" alt="" width="150"> | **Clown** (Kašpárek) | Škoda Felicia Pickup | Room in the back for a barrel and a victory. |
+| <img src="docs/auta/en/panda.webp" alt="" width="150"> | **Pink Panther** | Fiat Uno | Pink. Whoever laughs comes second. |
+| <img src="docs/auta/en/p106.webp" alt="" width="150"> | **Strawberry** (Jahoda) | Peugeot 106 Kid | Denim seats, foot to the floor. |
+| <img src="docs/auta/en/octavia.webp" alt="" width="150"> | **Bullet** (Střela) | Škoda Octavia 1.6 | 75 kilowatts on paper, a bullet at heart. |
+| <img src="docs/auta/en/legacy.webp" alt="" width="150"> | **Subaroo** (Subárko) | Subaru Legacy 2.0R | The boxer burbles, all four wheels pull. |
+| <img src="docs/auta/en/verso.webp" alt="" width="150"> | **Toyrolla** (Korolka) | Toyota Corolla Verso | Seven seats, and everyone yells to go faster. |
 
 ## Eight tracks
 
