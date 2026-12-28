@@ -10,7 +10,7 @@
 
 <p align="center">
   <b>A free 3D racing game in your browser.</b><br>
-  One Czech town, eight tracks, and seven cars we really had.
+  One Czech town, eight tracks, eleven cars, summer and winter.
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <b>Česky:</b> Závodní hra na skutečných ulicích Vlašimi. Osm tratí, sedm aut a závody s kamarády.<br>
+  <b>Česky:</b> Závodní hra na skutečných ulicích Vlašimi. Osm tratí, jedenáct aut, léto i zima a závody s kamarády.<br>
   Zdarma v prohlížeči, na počítači i telefonu. <a href="https://vrc.4xs.dev"><b>Jeďte už!</b></a>
 </p>
 
@@ -46,11 +46,13 @@ Every race can be replayed from the street, from the air or from the car, and sa
 |:---:|:---:|:---:|
 | **Okruh** in Clown<br>a win against five rivals | **Stodvanáctka** in Strawberry<br>5.4 km in 2:07.1 | **Beverly** in Bullet<br>a challenge between two friends |
 
-## Seven cars, seven nicknames
+## Eleven cars in three classes
 
-[![The cars on the website: a column of seven cars, one large 3D car and its detail card](img/auta.jpg)](https://vrcgame.4xs.dev)
+[![The cars on the website: buttons for the three classes, the two rally cars, one large 3D car and its detail card](img/auta.jpg)](https://vrcgame.4xs.dev)
 
-On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and try its colours.
+On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and try its colours. You race against cars of the same class, and each class has its own TOP 10.
+
+**Retro**, the seven cars we really had:
 
 | | Nickname | Car | |
 |:---:|---|---|---|
@@ -62,9 +64,23 @@ On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and
 | <img src="docs/auta/en/legacy.webp" alt="" width="150"> | **Subaroo** (Subárko) | Subaru Legacy 2.0R | The boxer burbles, all four wheels pull. |
 | <img src="docs/auta/en/verso.webp" alt="" width="150"> | **Toyrolla** (Korolka) | Toyota Corolla Verso | Seven seats, and everyone yells to go faster. |
 
+**Modern:**
+
+| | Nickname | Car | |
+|:---:|---|---|---|
+| <img src="docs/auta/en/octrs.webp" alt="" width="150"> | **Erko** | Škoda Octavia RS | A family car that hasn't been told. |
+| <img src="docs/auta/en/outback.webp" alt="" width="150"> | **Outík** | Subaru Outback | Into the woods, out of the woods, and over Kozel hill too. |
+
+**Rally:**
+
+| | Nickname | Car | |
+|:---:|---|---|---|
+| <img src="docs/auta/en/gryaris.webp" alt="" width="150"> | **Jerry** | Toyota GR Yaris Rally | Three doors, three cylinders, never enough. |
+| <img src="docs/auta/en/fabiars.webp" alt="" width="150"> | **Fabbie** (Fabča) | Škoda Fabia RS Rally | Roll cage, big wing, no radio. |
+
 ## Eight tracks
 
-Streets, houses and hills come from map data. Each track can be driven both ways, by day, at sunset or at night. On the [website](https://vrcgame.4xs.dev/en/) every track has a preview: its map with four places to watch out for, and the words of the co-driver.
+Streets, houses and hills come from map data. Most houses along the tracks, in town and in the villages, look like the real ones. Each track can be driven both ways, by day, at sunset or at night, in summer or winter. On the [website](https://vrcgame.4xs.dev/en/) every track has a preview: its map with four places to watch out for, and the words of the co-driver.
 
 | | Track | From where to where | Length |
 |:---:|---|---|---:|
@@ -84,6 +100,16 @@ Streets, houses and hills come from map data. Each track can be driven both ways
 | The little chapel on Beverly hill | The observatory | The ice rink |
 | ![Shop U Zelingrů at night](docs/img/zelingr.webp) | ![Grocery U Kolářů](docs/img/kolar.webp) | ![Domašínská brána at sunset](docs/img/domasin.webp) |
 | The shop U Zelingrů | The grocery U Kolářů | Domašínská brána, the Domašín gate |
+| ![Husovo náměstí at sunset](docs/img/husovo.webp) | ![Houses along the road in Domašín](docs/img/domky.webp) | ![The château gate on a winter night](docs/img/brana-zima.webp) |
+| Husovo náměstí, a town square | Domašín, a village on the way | The château gate in winter |
+
+## Summer and winter
+
+Winter is one button in the menu, for any track and any time of day. The roads are slippery, you brake much earlier, and winter times have their own TOP 10.
+
+| ![A country road in summer](docs/img/leto.webp) | ![The same road in winter](docs/img/zima.webp) |
+|:---:|:---:|
+| Summer | The same place in winter |
 
 ## Alone or with friends
 
@@ -92,7 +118,8 @@ Menus, captions, jokes and the co-driver speak English or Czech. Two flags in th
 | | |
 |---|---|
 | **VRC** | All eight tracks in a row, 35.3 km against the clock. Before each stage you see its map and the best drive so far, a co-driver reads you the bends, and every restart costs 5 seconds. |
-| **Race** (Závod) | A race against five rivals and everyday traffic. |
+| **[Race of the week](https://vrc.4xs.dev/?lang=en&tyden)** (Závod týdne) | A new track every Monday and one car, the same for everybody. Alone against the clock, with a fresh TOP 10. |
+| **Race** (Závod) | A race against five rivals of your class and everyday traffic. |
 | **Duel** (Souboj) | Live, up to six players. Send a link or a four-digit PIN. |
 | **Challenge** (Výzva) | Drive a time and send it to a friend, who races your ghost whenever it suits. |
 | **Replay** (Záznam) | Replay the race and save it as a video. |
@@ -115,13 +142,13 @@ Menus, captions, jokes and the co-driver speak English or Czech. Two flags in th
 
 ## All at a glance
 
-[![Overview picture of the game: tracks, cars, times of day and ways to play](bento/vrc-bento-1600.jpg)](bento/vrc-bento-4k.png)
+[![Overview picture of the game: car classes, summer and winter, tracks and ways to play](bento/vrc-bento-en-1600.jpg)](bento/vrc-bento-en-4k.png)
 
-<p align="center"><a href="bento/vrc-bento-4k.png">Open in 4K</a></p>
+<p align="center">Open in 4K: <a href="bento/vrc-bento-en-4k.png">English</a> · <a href="bento/vrc-bento-cs-4k.png">Czech</a></p>
 
 ## What is in this repository
 
-The finished website (`docs/`) in Czech and English with its videos, except for the turning 3D cars, which are only on [vrcgame.4xs.dev](https://vrcgame.4xs.dev), and the overview picture (`bento/`). The source code of the game is not public.
+The finished website (`docs/`) in Czech and English with its videos, except for the turning 3D cars, which are only on [vrcgame.4xs.dev](https://vrcgame.4xs.dev), and the overview pictures (`bento/`). The source code of the game is not public.
 
 ## Credits
 
