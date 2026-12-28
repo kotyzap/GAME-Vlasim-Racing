@@ -48,7 +48,7 @@ Every race can be replayed from the street, from the air or from the car, and sa
 
 ## Eleven cars in three classes
 
-[![The cars on the website: buttons for the three classes, the two rally cars, one large 3D car and its detail card](img/auta.jpg)](https://vrcgame.4xs.dev)
+[![The cars on the website: all eleven cars grouped by class, one large 3D car and its detail card](img/auta.jpg)](https://vrcgame.4xs.dev)
 
 On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and try its colours. You race against cars of the same class, and each class has its own TOP 10.
 
