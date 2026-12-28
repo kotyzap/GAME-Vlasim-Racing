@@ -64,7 +64,7 @@ On the [website](https://vrcgame.4xs.dev/en/) you can turn each car, zoom in and
 
 ## Eight tracks
 
-Streets, houses and hills come from map data. Each track can be driven both ways, by day, at sunset or at night.
+Streets, houses and hills come from map data. Each track can be driven both ways, by day, at sunset or at night. On the [website](https://vrcgame.4xs.dev/en/) every track has a preview: its map with four places to watch out for, and the words of the co-driver.
 
 | | Track | From where to where | Length |
 |:---:|---|---|---:|
@@ -91,7 +91,7 @@ Menus, captions, jokes and the co-driver speak English or Czech. Two flags in th
 
 | | |
 |---|---|
-| **VRC** | All eight tracks in a row, 35.3 km against the clock. A co-driver reads you the bends, and every restart costs 5 seconds. |
+| **VRC** | All eight tracks in a row, 35.3 km against the clock. Before each stage you see its map and the best drive so far, a co-driver reads you the bends, and every restart costs 5 seconds. |
 | **Race** (Závod) | A race against five rivals and everyday traffic. |
 | **Duel** (Souboj) | Live, up to six players. Send a link or a four-digit PIN. |
 | **Challenge** (Výzva) | Drive a time and send it to a friend, who races your ghost whenever it suits. |
