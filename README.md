@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://vrc.4xs.dev"><img src="img/film.webp" alt="Intro film: seven cars drive past by day, in the evening and at night, then stand in formation in front of the château gate in Vlašim" width="100%"></a>
+  <a href="https://vrc.4xs.dev"><img src="img/film.webp" alt="Intro film: seven cars drive past by day, in the evening and at night, then all eleven cars stand in formation in front of the château gate in Vlašim" width="100%"></a>
 </p>
 
 <p align="center">
@@ -36,9 +36,9 @@
 
 ## See it drive
 
-[![The trailer: seven cars at the castle gate at night, with the VRC logo](docs/img/jizda-promo-en.webp)](https://vrcgame.4xs.dev/video/promo-en.mp4)
+[![The trailer: eleven cars at the castle gate at night, with the VRC logo](docs/img/jizda-promo-en.webp)](https://vrcgame.4xs.dev/video/promo-en.mp4)
 
-**[Watch the trailer](https://vrcgame.4xs.dev/video/promo-en.mp4)**, 34 seconds, in English. Also [in Czech](https://vrcgame.4xs.dev/video/promo.mp4).
+**[Watch the trailer](https://vrcgame.4xs.dev/video/promo-en.mp4)**, 37 seconds, in English. Also [in Czech](https://vrcgame.4xs.dev/video/promo.mp4).
 
 Every race can be replayed from the street, from the air or from the car, and saved as a video. These three were made in the game itself. Click a picture to watch.
 
